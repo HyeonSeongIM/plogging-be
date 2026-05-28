@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew compileJava)",
+      "Bash(./gradlew test *)",
+      "Bash(./gradlew bootRun)",
+      "Read(//tmp/**)",
+      "Bash(curl -s \"https://search.maven.org/solrsearch/select?q=g:org.springdoc+a:springdoc-openapi-starter-webmvc-ui&rows=5&wt=json\")",
+      "Bash(curl -s http://localhost:8080/v3/api-docs)",
+      "Bash(pkill -f \"plogging\")"
+    ]
+  }
+}
